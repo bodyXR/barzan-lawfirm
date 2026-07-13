@@ -8,6 +8,7 @@ import StatsBand from "../components/StatsBand";
 import PageHero from "../components/PageHero";
 import RippleButton from "../components/RippleButton";
 import Image from "next/image";
+import FadeUp from "../components/FadeUp";
 
 export const metadata: Metadata = {
   title: "كلمة رئيس المكتب",
@@ -73,66 +74,68 @@ export default function ChairmanMessagePage() {
               </div>
 
               {/* Letter content */}
-              <div className="space-y-8">
-                <p className="text-base leading-loose text-ivory-muted md:text-lg">
-                  نؤمن في مكتب برزان للمحاماة والاستشارات القانونية والتحكيم بأن
-                  العمل القانوني لا يقتصر على تقديم الرأي أو مباشرة الإجراءات
-                  القضائية فحسب، بل يقوم على بناء الثقة، وفهم احتياجات العملاء،
-                  وتقديم حلول قانونية عملية تحفظ الحقوق وتدعم المصالح وفق أعلى
-                  درجات المهنية والالتزام.
-                </p>
-
-                <p className="text-base leading-loose text-ivory-muted md:text-lg">
-                  وقد جاء تأسيس المكتب انطلاقاً من رؤية تسعى إلى تقديم نموذج
-                  قانوني مؤسسي حديث يجمع بين الخبرة القانونية المتخصصة،
-                  والاحتراف في الأداء، والقدرة على مواكبة التطورات التشريعية
-                  ومتطلبات بيئة الأعمال المعاصرة، بما يحقق قيمة حقيقية للعملاء
-                  ويعزز جودة الخدمات القانونية المقدمة لهم.
-                </p>
-
-                <div className="pt-8">
-                  <div className="flex flex-col">
-                    <span className="eyebrow">
-                      التزامنا المهني ورؤيتنا المستقبلية
-                    </span>
-                    <span className="gold-rule mt-3 mb-6" />
-                  </div>
+              <FadeUp>
+                <div className="space-y-8">
+                  <p className="text-base leading-loose text-ivory-muted md:text-lg">
+                    نؤمن في مكتب برزان للمحاماة والاستشارات القانونية والتحكيم
+                    بأن العمل القانوني لا يقتصر على تقديم الرأي أو مباشرة
+                    الإجراءات القضائية فحسب، بل يقوم على بناء الثقة، وفهم
+                    احتياجات العملاء، وتقديم حلول قانونية عملية تحفظ الحقوق
+                    وتدعم المصالح وفق أعلى درجات المهنية والالتزام.
+                  </p>
 
                   <p className="text-base leading-loose text-ivory-muted md:text-lg">
-                    نحرص في جميع أعمالنا على الالتزام بالدقة، والسرية، والنزاهة
-                    المهنية، مع تبني نهج عملي قائم على الدراسة المتأنية، وسرعة
-                    الاستجابة، وتقديم الحلول القانونية المناسبة لكل حالة وفق
-                    طبيعتها وظروفها الخاصة.
+                    وقد جاء تأسيس المكتب انطلاقاً من رؤية تسعى إلى تقديم نموذج
+                    قانوني مؤسسي حديث يجمع بين الخبرة القانونية المتخصصة،
+                    والاحتراف في الأداء، والقدرة على مواكبة التطورات التشريعية
+                    ومتطلبات بيئة الأعمال المعاصرة، بما يحقق قيمة حقيقية للعملاء
+                    ويعزز جودة الخدمات القانونية المقدمة لهم.
                   </p>
 
-                  <p className="mt-6 text-base leading-loose text-ivory-muted md:text-lg">
-                    كما نؤمن بأهمية التطوير المستمر ومواكبة التحول الرقمي في
-                    القطاع القانوني بما يسهم في رفع كفاءة العمل وتحسين تجربة
-                    العملاء.
-                  </p>
+                  <div className="pt-8">
+                    <div className="flex flex-col">
+                      <span className="eyebrow">
+                        التزامنا المهني ورؤيتنا المستقبلية
+                      </span>
+                      <span className="gold-rule mt-3 mb-6" />
+                    </div>
 
-                  <p className="mt-6 text-base leading-loose text-ivory-muted md:text-lg">
-                    إن ثقة عملائنا تمثل مسؤولية كبيرة نعتز بها، ونسعى دائماً إلى
-                    المحافظة عليها من خلال تقديم خدمات قانونية واستشارية ترتكز
-                    على الجودة والاحترافية والمصداقية.
-                  </p>
+                    <p className="text-base leading-loose text-ivory-muted md:text-lg">
+                      نحرص في جميع أعمالنا على الالتزام بالدقة، والسرية،
+                      والنزاهة المهنية، مع تبني نهج عملي قائم على الدراسة
+                      المتأنية، وسرعة الاستجابة، وتقديم الحلول القانونية
+                      المناسبة لكل حالة وفق طبيعتها وظروفها الخاصة.
+                    </p>
+
+                    <p className="mt-6 text-base leading-loose text-ivory-muted md:text-lg">
+                      كما نؤمن بأهمية التطوير المستمر ومواكبة التحول الرقمي في
+                      القطاع القانوني بما يسهم في رفع كفاءة العمل وتحسين تجربة
+                      العملاء.
+                    </p>
+
+                    <p className="mt-6 text-base leading-loose text-ivory-muted md:text-lg">
+                      إن ثقة عملائنا تمثل مسؤولية كبيرة نعتز بها، ونسعى دائماً
+                      إلى المحافظة عليها من خلال تقديم خدمات قانونية واستشارية
+                      ترتكز على الجودة والاحترافية والمصداقية.
+                    </p>
+                  </div>
+
+                  {/* Signature */}
+                  <div className="pt-6">
+                    <span className="gold-rule" />
+                    <p className="mt-4 font-display font-bold text-xl text-ivory">
+                      فهد بن يوسف الهيدوس
+                    </p>
+                    <p className="eyebrow mt-1">رئيس مجلس الإدارة</p>
+                  </div>
+
+                  <div className="pt-4">
+                    <RippleButton href="/about">
+                      تعرّف على المكتب <ArrowUpLeft size={14} />
+                    </RippleButton>
+                  </div>
                 </div>
-
-                {/* Signature */}
-                <div className="pt-6">
-                  <span className="gold-rule" />
-                  <p className="mt-4 font-display font-bold text-xl text-ivory">
-                    فهد بن يوسف الهيدوس
-                  </p>
-                  <p className="eyebrow mt-1">رئيس مجلس الإدارة</p>
-                </div>
-
-                <div className="pt-4">
-                  <RippleButton href="/about">
-                    تعرّف على المكتب <ArrowUpLeft size={14} />
-                  </RippleButton>
-                </div>
-              </div>
+              </FadeUp>
             </div>
           </div>
         </section>

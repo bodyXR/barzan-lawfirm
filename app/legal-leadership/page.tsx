@@ -6,6 +6,7 @@ import Footer from "../components/Footer";
 import ClosingCTA from "../components/ClosingCTA";
 import PageHero from "../components/PageHero";
 import RippleButton from "../components/RippleButton";
+import FadeUp from "../components/FadeUp";
 
 export const metadata: Metadata = {
   title: "الريادة القانونية",
@@ -68,38 +69,40 @@ export default function LegalLeadershipPage() {
               <span className="gold-rule" />
               <span className="eyebrow">ركائز الريادة</span>
             </div>
-            <div className="mt-12 grid gap-px bg-border border border-border md:grid-cols-3">
-              {[
-                {
-                  n: "01",
-                  title: "الاحتراف",
-                  body: "كل تكليف يُعالَج بمعايير المهنية القانونية الأعلى — دراسة متأنية، استراتيجية مدروسة، تنفيذ دقيق.",
-                },
-                {
-                  n: "02",
-                  title: "الدقة",
-                  body: "تفاصيل القانون تصنع الفارق. نبني كل موقف قانوني على أساس تحليل معمّق للنصوص والتشريعات والسوابق.",
-                },
-                {
-                  n: "03",
-                  title: "الالتزام",
-                  body: "ثقة عملائنا تمثّل مسؤولية كبيرة نعتز بها، ونسعى دائماً إلى المحافظة عليها من خلال الجودة والاحترافية.",
-                },
-              ].map((p) => (
-                <div key={p.n} className="bg-background p-10 md:p-12">
-                  <span className="font-display text-5xl text-gold/30">
-                    {p.n}
-                  </span>
-                  <h2 className="mt-6 font-display font-bold text-2xl text-ivory">
-                    {p.title}
-                  </h2>
-                  <span className="gold-rule mt-4" />
-                  <p className="mt-5 text-sm leading-loose text-muted-foreground">
-                    {p.body}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <FadeUp>
+              <div className="mt-12 grid gap-px bg-border border border-border md:grid-cols-3">
+                {[
+                  {
+                    n: "01",
+                    title: "الاحتراف",
+                    body: "كل تكليف يُعالَج بمعايير المهنية القانونية الأعلى — دراسة متأنية، استراتيجية مدروسة، تنفيذ دقيق.",
+                  },
+                  {
+                    n: "02",
+                    title: "الدقة",
+                    body: "تفاصيل القانون تصنع الفارق. نبني كل موقف قانوني على أساس تحليل معمّق للنصوص والتشريعات والسوابق.",
+                  },
+                  {
+                    n: "03",
+                    title: "الالتزام",
+                    body: "ثقة عملائنا تمثّل مسؤولية كبيرة نعتز بها، ونسعى دائماً إلى المحافظة عليها من خلال الجودة والاحترافية.",
+                  },
+                ].map((p) => (
+                  <div key={p.n} className="bg-background p-10 md:p-12">
+                    <span className="font-display text-5xl text-gold/30">
+                      {p.n}
+                    </span>
+                    <h2 className="mt-6 font-display font-bold text-2xl text-ivory">
+                      {p.title}
+                    </h2>
+                    <span className="gold-rule mt-4" />
+                    <p className="mt-5 text-sm leading-loose text-muted-foreground">
+                      {p.body}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </FadeUp>
           </div>
         </section>
 

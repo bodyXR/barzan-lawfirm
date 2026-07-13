@@ -5,6 +5,7 @@ import { ArrowUpLeft, Calendar, Clock, ChevronRight } from "lucide-react";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 import ClosingCTA from "../../components/ClosingCTA";
+import FadeUp from "../../components/FadeUp";
 
 type BlogPost = {
   slug: string;
@@ -200,19 +201,21 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="container-luxe">
             <div className="max-w-3xl mx-auto">
               {post.sections.map((section, i) => (
-                <div key={i} className="mb-12">
-                  {section.heading && (
-                    <h2 className="font-display font-bold text-2xl text-ivory mb-4">
-                      <span className="text-gold ml-2">
-                        {String(i).padStart(2, "0")}.
-                      </span>
-                      {section.heading}
-                    </h2>
-                  )}
-                  <p className="text-base leading-loose text-ivory-muted">
-                    {section.body}
-                  </p>
-                </div>
+                <FadeUp key={i} delay={i * 60}>
+                  <div className="mb-12">
+                    {section.heading && (
+                      <h2 className="font-display font-bold text-2xl text-ivory mb-4">
+                        <span className="text-gold ml-2">
+                          {String(i).padStart(2, "0")}.
+                        </span>
+                        {section.heading}
+                      </h2>
+                    )}
+                    <p className="text-base leading-loose text-ivory-muted">
+                      {section.body}
+                    </p>
+                  </div>
+                </FadeUp>
               ))}
 
               <div className="mt-16 pt-10 border-t border-border">

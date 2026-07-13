@@ -5,6 +5,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ClosingCTA from "../components/ClosingCTA";
 import PageHero from "../components/PageHero";
+import FadeUp from "../components/FadeUp";
 
 export const metadata: Metadata = {
   title: "المدونة",
@@ -58,41 +59,40 @@ export default function BlogPage() {
           <div className="container-luxe">
             <div className="grid gap-8 md:grid-cols-2">
               {POSTS.map((post) => (
-                <article
-                  key={post.slug}
-                  className="group glass-card p-10 transition-all duration-500 hover:border-gold/30"
-                >
-                  <div className="flex items-center gap-4 text-xs text-muted-foreground">
-                    <span className="flex items-center gap-2">
-                      <Calendar size={12} className="text-gold" />
-                      {post.date}
-                    </span>
-                    <span className="flex items-center gap-2">
-                      <Clock size={12} className="text-gold" />
-                      {post.readTime}
-                    </span>
-                  </div>
+                <FadeUp key={post.slug}>
+                  <article className="group glass-card p-10 transition-all duration-500 hover:border-gold/30">
+                    <div className="flex items-center gap-4 text-xs text-muted-foreground">
+                      <span className="flex items-center gap-2">
+                        <Calendar size={12} className="text-gold" />
+                        {post.date}
+                      </span>
+                      <span className="flex items-center gap-2">
+                        <Clock size={12} className="text-gold" />
+                        {post.readTime}
+                      </span>
+                    </div>
 
-                  <h2 className="mt-6 font-display font-bold text-2xl text-ivory leading-snug">
-                    {post.title}
-                    <span className="block font-display-light text-gold text-xl mt-1">
-                      {post.titleSub}
-                    </span>
-                  </h2>
+                    <h2 className="mt-6 font-display font-bold text-2xl text-ivory leading-snug">
+                      {post.title}
+                      <span className="block font-display-light text-gold text-xl mt-1">
+                        {post.titleSub}
+                      </span>
+                    </h2>
 
-                  <span className="gold-rule mt-4" />
+                    <span className="gold-rule mt-4" />
 
-                  <p className="mt-5 text-sm leading-loose text-muted-foreground line-clamp-3">
-                    {post.excerpt}
-                  </p>
+                    <p className="mt-5 text-sm leading-loose text-muted-foreground line-clamp-3">
+                      {post.excerpt}
+                    </p>
 
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="mt-8 inline-flex items-center gap-2 text-xs tracking-[0.15em] text-gold hover:opacity-80 transition-opacity"
-                  >
-                    قراءة المزيد <ArrowUpLeft size={14} />
-                  </Link>
-                </article>
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="mt-8 inline-flex items-center gap-2 text-xs tracking-[0.15em] text-gold hover:opacity-80 transition-opacity"
+                    >
+                      قراءة المزيد <ArrowUpLeft size={14} />
+                    </Link>
+                  </article>
+                </FadeUp>
               ))}
             </div>
           </div>

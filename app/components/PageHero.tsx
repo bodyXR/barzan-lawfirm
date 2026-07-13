@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowUpLeft } from "lucide-react";
+import FadeUp from "./FadeUp";
 
 interface PageHeroProps {
   eyebrow: string;
@@ -79,28 +80,30 @@ export default function PageHero({
 
       {/* ── Content ── */}
       <div className="container-luxe relative">
-        <div className="flex items-center gap-4">
-          <span className="gold-rule" />
-          <span className="eyebrow">{eyebrow}</span>
-        </div>
-
-        <h1 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl lg:text-7xl max-w-3xl">
-          {title}
-        </h1>
-
-        {description && (
-          <p className="mt-8 max-w-2xl text-lg leading-loose text-ivory-muted">
-            {description}
-          </p>
-        )}
-
-        {cta && (
-          <div className="mt-10">
-            <Link href={cta.href} className="btn-gold btn-gold-hover">
-              {cta.label} <ArrowUpLeft size={16} />
-            </Link>
+        <FadeUp>
+          <div className="flex items-center gap-4">
+            <span className="gold-rule" />
+            <span className="eyebrow">{eyebrow}</span>
           </div>
-        )}
+
+          <h1 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl lg:text-7xl max-w-3xl">
+            {title}
+          </h1>
+
+          {description && (
+            <p className="mt-8 max-w-2xl text-lg leading-loose text-ivory-muted">
+              {description}
+            </p>
+          )}
+
+          {cta && (
+            <div className="mt-10">
+              <Link href={cta.href} className="btn-gold btn-gold-hover">
+                {cta.label} <ArrowUpLeft size={16} />
+              </Link>
+            </div>
+          )}
+        </FadeUp>
       </div>
     </section>
   );

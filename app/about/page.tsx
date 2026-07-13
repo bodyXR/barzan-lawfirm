@@ -6,6 +6,7 @@ import Footer from "../components/Footer";
 import ClosingCTA from "../components/ClosingCTA";
 import PageHero from "../components/PageHero";
 import RippleButton from "../components/RippleButton";
+import FadeUp from "../components/FadeUp";
 
 export const metadata: Metadata = {
   title: "من نحن",
@@ -53,12 +54,14 @@ export default function AboutPage() {
                 <span className="gold-rule" />
                 <span className="eyebrow">التميز في الحلول القانونية</span>
               </div>
-              <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
-                خبرة قانونية
-                <span className="block font-display-light text-gold">
-                  ومالية متقدمة
-                </span>
-              </h2>
+              <FadeUp>
+                <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
+                  خبرة قانونية
+                  <span className="block font-display-light text-gold">
+                    ومالية متقدمة
+                  </span>
+                </h2>
+              </FadeUp>
               <p className="mt-8 text-base leading-loose text-ivory-muted md:text-lg">
                 يتميز المكتب بخبرة واسعة في مجالات القانون المصرفي، والقانون
                 التجاري، والتمويل، والحوكمة والامتثال، وصياغة العقود، وإدارة
@@ -85,12 +88,14 @@ export default function AboutPage() {
                 <span className="gold-rule" />
                 <span className="eyebrow">عن رئيس المكتب</span>
               </div>
-              <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
-                المحامي / فهد بن يوسف
-                <span className="block font-display-light text-gold">
-                  الهيدوس
-                </span>
-              </h2>
+              <FadeUp>
+                <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
+                  المحامي / فهد بن يوسف
+                  <span className="block font-display-light text-gold">
+                    الهيدوس
+                  </span>
+                </h2>
+              </FadeUp>
               <p className="mt-8 text-base leading-loose text-ivory-muted md:text-lg">
                 يقود المكتب المحامي فهد بن يوسف الهيدوس، رئيس مجلس الإدارة،
                 والذي يمتلك خبرة قانونية ومصرفية متقدمة في مجالات الامتثال،
@@ -141,12 +146,14 @@ export default function AboutPage() {
                 <span className="gold-rule" />
                 <span className="eyebrow">منهجنا ورؤيتنا</span>
               </div>
-              <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
-                نهج مؤسسي يجمع
-                <span className="block font-display-light text-gold">
-                  الخبرة بالمصداقية
-                </span>
-              </h2>
+              <FadeUp>
+                <h2 className="mt-6 font-display font-extrabold text-4xl leading-tight text-ivory md:text-5xl">
+                  نهج مؤسسي يجمع
+                  <span className="block font-display-light text-gold">
+                    الخبرة بالمصداقية
+                  </span>
+                </h2>
+              </FadeUp>
               <p className="mt-8 text-base leading-loose text-ivory-muted md:text-lg">
                 يعتمد مكتب برزان نهجاً مؤسسياً يجمع بين الخبرة القانونية العميقة
                 والفهم المتقدم للقطاع المصرفي والمالي، مما يمكنه من تقديم خدمات

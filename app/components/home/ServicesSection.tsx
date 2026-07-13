@@ -9,6 +9,7 @@ import {
   ArrowUpLeft,
 } from "lucide-react";
 import RippleButton from "../RippleButton";
+import FadeUp from "../FadeUp";
 
 const SERVICES = [
   {
@@ -47,57 +48,58 @@ export default function ServicesSection() {
   return (
     <section id="services" className="py-28 md:py-40 bg-background">
       <div className="container-luxe">
-        <div className="max-w-2xl">
-          <div className="flex items-center gap-4">
-            <span className="gold-rule" />
-            <span className="eyebrow">خدماتنا القانونية</span>
+        <FadeUp>
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-4">
+              <span className="gold-rule" />
+              <span className="eyebrow">خدماتنا القانونية</span>
+            </div>
+            <h2 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl">
+              ستّة محاور
+              <span className="font-display-light text-gold"> للممارسة.</span>
+            </h2>
+            <p className="mt-6 text-ivory-muted leading-loose md:text-lg">
+              استشارات شاملة في المجالات الأكثر أهمية للمؤسسات الحديثة العاملة
+              في قطر والمنطقة.
+            </p>
           </div>
-          <h2 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl">
-            ستّة محاور
-            <span className="font-display-light text-gold"> للممارسة.</span>
-          </h2>
-          <p className="mt-6 text-ivory-muted leading-loose md:text-lg">
-            استشارات شاملة في المجالات الأكثر أهمية للمؤسسات الحديثة العاملة في
-            قطر والمنطقة.
-          </p>
-        </div>
+        </FadeUp>
 
-        {/* 
-          Grid approach: outer border box + cards separated by
-          a 1px border-color background gap. Works reliably across breakpoints.
-        */}
-        <div className="mt-20 border border-border overflow-hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-px">
-          {SERVICES.map(({ icon: Icon, title, body }) => (
-            <article
-              key={title}
-              className="group bg-background  border p-8 md:p-10 transition-colors duration-300 hover:bg-card flex flex-col"
-            >
-              <Icon strokeWidth={1} className="h-10 w-10 text-gold" />
-              <h3 className="mt-7 font-display font-bold text-2xl text-ivory">
-                {title}
-              </h3>
-              <div className="mt-4 w-12 h-px bg-linear-to-r from-transparent via-gold to-transparent" />
-              <p className="mt-5 text-sm leading-loose text-muted-foreground flex-1">
-                {body}
-              </p>
-              {/* Visible on mobile/tablet; hover-reveal on desktop */}
-              <Link
-                href="/services"
-                className="mt-6 inline-flex items-center gap-2 text-xs tracking-[0.15em] text-gold
-                  lg:opacity-0 lg:translate-x-2 lg:transition-all lg:duration-500
-                  lg:group-hover:opacity-100 lg:group-hover:translate-x-0"
+        <FadeUp delay={150}>
+          <div className="mt-20 border border-border overflow-hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+            {SERVICES.map(({ icon: Icon, title, body }) => (
+              <article
+                key={title}
+                className="group bg-background p-8 md:p-10 transition-colors duration-300 hover:bg-card flex flex-col"
               >
-                اعرف المزيد <ArrowUpLeft size={14} />
-              </Link>
-            </article>
-          ))}
-        </div>
+                <Icon strokeWidth={1} className="h-10 w-10 text-gold" />
+                <h3 className="mt-7 font-display font-bold text-2xl text-ivory">
+                  {title}
+                </h3>
+                <div className="mt-4 w-12 h-px bg-linear-to-r from-transparent via-gold to-transparent" />
+                <p className="mt-5 text-sm leading-loose text-muted-foreground flex-1">
+                  {body}
+                </p>
+                <Link
+                  href="/services"
+                  className="mt-6 inline-flex items-center gap-2 text-xs tracking-[0.15em] text-gold
+                    lg:opacity-0 lg:translate-x-2 lg:transition-all lg:duration-500
+                    lg:group-hover:opacity-100 lg:group-hover:translate-x-0"
+                >
+                  اعرف المزيد <ArrowUpLeft size={14} />
+                </Link>
+              </article>
+            ))}
+          </div>
+        </FadeUp>
 
-        <div className="mt-12 text-center">
-          <RippleButton href="/services">
-            عرض جميع الخدمات (8 مجالات)
-          </RippleButton>
-        </div>
+        <FadeUp delay={250}>
+          <div className="mt-12 text-center">
+            <RippleButton href="/services">
+              عرض جميع الخدمات (8 مجالات)
+            </RippleButton>
+          </div>
+        </FadeUp>
       </div>
     </section>
   );

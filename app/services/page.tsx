@@ -15,6 +15,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ClosingCTA from "../components/ClosingCTA";
 import PageHero from "../components/PageHero";
+import FadeUp from "../components/FadeUp";
 
 export const metadata: Metadata = {
   title: "خدماتنا",
@@ -120,9 +121,11 @@ export default function ServicesPage() {
                       className="h-8 w-8 text-gold shrink-0"
                     />
                     <div className="flex flex-col gap-2 items-start">
-                      <h2 className="font-display font-bold text-2xl text-ivory">
-                        {title}
-                      </h2>
+                      <FadeUp>
+                        <h2 className="font-display font-bold text-2xl text-ivory">
+                          {title}
+                        </h2>
+                      </FadeUp>
                       <span className="gold-rule " />
                       <span className="text-[0.65rem] tracking-[0.15em] text-muted-foreground">
                         {subtitle}

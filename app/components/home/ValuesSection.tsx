@@ -5,6 +5,7 @@ import {
   Lock,
   Sparkles,
 } from "lucide-react";
+import FadeUp from "../FadeUp";
 
 const VALUES = [
   {
@@ -38,34 +39,38 @@ export default function ValuesSection() {
   return (
     <section id="values" className="py-28 md:py-40 bg-background">
       <div className="container-luxe">
-        <div className="max-w-2xl">
-          <div className="flex items-center gap-4">
-            <span className="gold-rule" />
-            <span className="eyebrow">قيمنا</span>
+        <FadeUp>
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-4">
+              <span className="gold-rule" />
+              <span className="eyebrow">قيمنا</span>
+            </div>
+            <h2 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl">
+              مبادئ
+              <span className="font-display-light text-gold">
+                {" "}
+                توجّه عملنا.
+              </span>
+            </h2>
           </div>
-          <h2 className="mt-6 font-display font-extrabold text-5xl leading-tight text-ivory md:text-6xl">
-            مبادئ
-            <span className="font-display-light text-gold"> توجّه عملنا.</span>
-          </h2>
-        </div>
+        </FadeUp>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-5">
-          {VALUES.map(({ icon: Icon, title, body }) => (
-            <div
-              key={title}
-              className="group border-t border-gold/40 pt-8 transition-all duration-300 hover:border-gold cursor-default"
-            >
-              <Icon
-                strokeWidth={1}
-                className="h-8 w-8 text-gold transition-transform duration-300 group-hover:scale-110"
-              />
-              <h3 className="mt-6 font-display font-bold text-xl text-ivory">
-                {title}
-              </h3>
-              <p className="mt-3 text-sm leading-loose text-muted-foreground transition-colors duration-300 group-hover:text-ivory-muted">
-                {body}
-              </p>
-            </div>
+          {VALUES.map(({ icon: Icon, title, body }, i) => (
+            <FadeUp key={title} delay={i * 80}>
+              <div className="group border-t border-gold/40 pt-8 transition-all duration-300 hover:border-gold cursor-default">
+                <Icon
+                  strokeWidth={1}
+                  className="h-8 w-8 text-gold transition-transform duration-300 group-hover:scale-110"
+                />
+                <h3 className="mt-6 font-display font-bold text-xl text-ivory">
+                  {title}
+                </h3>
+                <p className="mt-3 text-sm leading-loose text-muted-foreground transition-colors duration-300 group-hover:text-ivory-muted">
+                  {body}
+                </p>
+              </div>
+            </FadeUp>
           ))}
         </div>
       </div>
