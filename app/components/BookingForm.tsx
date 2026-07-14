@@ -310,7 +310,7 @@ export default function BookingForm() {
       <button
         type="submit"
         disabled={loading}
-        className="btn-gold btn-gold-hover w-full justify-center disabled:opacity-60 disabled:cursor-not-allowed"
+        className="btn-gold w-full justify-center disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {loading ? (
           "جارٍ الإرسال..."

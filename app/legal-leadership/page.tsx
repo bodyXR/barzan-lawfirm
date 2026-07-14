@@ -49,14 +49,16 @@ export default function LegalLeadershipPage() {
                 والقدرة على مواكبة التطورات القانونية والاقتصادية المتسارعة، بما
                 يضمن حماية المصالح وتحقيق أفضل النتائج بكفاءة وموثوقية.
               </p>
-              <div className="flex flex-wrap gap-4 pt-4">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 pt-4">
                 <Link
                   href="/book-consultation"
-                  className="btn-gold btn-gold-hover"
+                  className="btn-gold justify-center"
                 >
                   احصل على استشارة <ArrowUpLeft size={16} />
                 </Link>
-                <RippleButton href="/about">تعرّف على المكتب</RippleButton>
+                <RippleButton href="/about" className="justify-center">
+                  تعرّف على المكتب
+                </RippleButton>
               </div>
             </div>
           </div>

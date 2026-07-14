@@ -20,7 +20,13 @@ export default function PageHero({
   backdrop,
 }: PageHeroProps) {
   return (
-    <section className="relative pt-40 pb-28 overflow-hidden bg-ink">
+    <section
+      className="relative pt-40 pb-28 overflow-hidden"
+      style={{
+        backgroundImage:
+          "linear-gradient(160deg, oklch(0.2 0.04 260) 0%, oklch(0.16 0.03 260) 50%, oklch(0.13 0.02 260) 100%)",
+      }}
+    >
       {/* ── Corner bracket top-right ── */}
       <svg
         aria-hidden="true"
@@ -38,7 +44,7 @@ export default function PageHero({
       {/* ── Corner bracket bottom-left ── */}
       <svg
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-6 md:left-12 w-16 h-16 opacity-20"
+        className="pointer-events-none absolute bottom-10 left-6 md:left-12 w-16 h-16 opacity-20"
         viewBox="0 0 64 64"
         fill="none"
       >
@@ -53,7 +59,7 @@ export default function PageHero({
       {backdrop && (
         <span
           aria-hidden="true"
-          className="pointer-events-none select-none absolute bottom-10 left-0 font-display font-extrabold leading-none text-[22vw] text-ivory/[0.025] tracking-tighter"
+          className="pointer-events-none select-none absolute bottom-20 left-0 font-display font-extrabold leading-none text-[22vw] text-ivory/[0.07] tracking-tighter"
         >
           {backdrop}
         </span>
@@ -79,7 +85,7 @@ export default function PageHero({
       </svg>
 
       {/* ── Content ── */}
-      <div className="container-luxe relative">
+      <div className="container-luxe relative pb-16">
         <FadeUp>
           <div className="flex items-center gap-4">
             <span className="gold-rule" />
@@ -98,7 +104,7 @@ export default function PageHero({
 
           {cta && (
             <div className="mt-10">
-              <Link href={cta.href} className="btn-gold btn-gold-hover">
+              <Link href={cta.href} className="btn-gold">
                 {cta.label} <ArrowUpLeft size={16} />
               </Link>
             </div>

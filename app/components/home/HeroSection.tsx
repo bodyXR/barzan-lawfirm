@@ -12,8 +12,8 @@ export default function HeroSection() {
         height={1280}
         className="absolute inset-0 h-full w-full object-cover animate-hero-img"
       />
-      <div className="absolute inset-0 bg-linear-to-l from-ink via-ink/85 to-ink/30" />
-      <div className="absolute inset-0 bg-linear-to-t from-ink via-transparent to-ink/40" />
+      <div className="absolute inset-0 bg-linear-to-l from-ink via-ink/55 to-ink/30" />
+      {/* <div className="absolute inset-0 bg-linear-to-t from-ink via-transparent to-ink/40" /> */}
 
       <div className="container-luxe relative flex min-h-screen flex-col justify-center pt-28 pb-20">
         <div className="max-w-2xl">
@@ -46,14 +46,16 @@ export default function HeroSection() {
 
           {/* CTAs */}
           <div
-            className="mt-12 flex flex-wrap items-center gap-4 animate-fade-up"
+            className="mt-12 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 animate-fade-up"
             style={{ animationDelay: "550ms" }}
           >
-            <Link href="/book-consultation" className="btn-gold btn-gold-hover">
+            <Link href="/book-consultation" className="btn-gold justify-center">
               احجز استشارة
               <ArrowUpLeft size={16} />
             </Link>
-            <RippleButton href="/services">تعرّف على خدماتنا</RippleButton>
+            <RippleButton href="/services" className="justify-center">
+              تعرّف على خدماتنا
+            </RippleButton>
           </div>
 
           {/* Trust badge */}
@@ -69,9 +71,9 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
+      {/* Scroll indicator — hidden on mobile */}
       <div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-fade-up"
+        className="hidden sm:flex absolute bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-2 animate-fade-up"
         style={{ animationDelay: "900ms" }}
       >
         <span className="text-[0.65rem] tracking-[0.3em] text-ivory-muted">

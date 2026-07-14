@@ -189,27 +189,14 @@
 }
 
 @utility bg-noise {
-  background-color: oklch(0.14 0.025 260);
+  background-color: oklch(0.16 0.03 260);
   background-image:
-    /* gold streak — top-right corner */
     radial-gradient(
-      ellipse 80% 40% at 100% 0%,
-      oklch(0.78 0.13 82 / 0.18) 0%,
-      transparent 60%
+      ellipse 100% 50% at 50% 0%,
+      oklch(0.78 0.13 82 / 0.06) 0%,
+      transparent 70%
     ),
-    /* ink vignette — bottom-left */
-      radial-gradient(
-        ellipse 70% 60% at 0% 100%,
-        oklch(0.08 0.01 260 / 0.9) 0%,
-        transparent 55%
-      ),
-    /* wide sweep across center */
-      linear-gradient(
-        135deg,
-        oklch(0.2 0.04 260) 0%,
-        oklch(0.12 0.012 260) 45%,
-        oklch(0.17 0.03 260) 100%
-      );
+    linear-gradient(180deg, oklch(0.19 0.04 260) 0%, oklch(0.15 0.03 260) 100%);
 }
 
 @utility btn-gold {
@@ -234,12 +221,12 @@
     transform 0.4s ease,
     box-shadow 0.4s ease,
     filter 0.4s ease;
-}
-@utility btn-gold-hover {
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-gold);
-    filter: brightness(1.05);
+  @media (hover: hover) {
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+      filter: brightness(1.05);
+    }
   }
 }
 
@@ -257,9 +244,11 @@
   background: transparent;
   border: 1px solid var(--gold);
   transition: all 0.4s ease;
-  &:hover {
-    background: var(--gold);
-    color: var(--ink);
+  @media (hover: hover) {
+    &:hover {
+      background: var(--gold);
+      color: var(--ink);
+    }
   }
 }
 
@@ -278,10 +267,12 @@
   color: var(--gold);
   background: transparent;
   border: 1px solid var(--gold);
-  transition: color 0.4s ease;
   z-index: 0;
-  &:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    transition: color 0.4s ease;
+    &:hover {
+      color: var(--ink);
+    }
   }
 }
 
@@ -293,14 +284,16 @@
   border-radius: 50%;
   background-color: var(--gold);
   transform: translate(-50%, -50%);
-  transition:
-    width 0.5s ease-in-out,
-    height 0.5s ease-in-out;
   z-index: -1;
   pointer-events: none;
-  .btn-outline-gold-ripple:hover & {
-    width: 400px;
-    height: 400px;
+  @media (hover: hover) {
+    transition:
+      width 0.5s ease-in-out,
+      height 0.5s ease-in-out;
+    .btn-outline-gold-ripple:hover & {
+      width: 400px;
+      height: 400px;
+    }
   }
 }
 

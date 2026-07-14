@@ -37,7 +37,7 @@ export default function ClosingCTA() {
         height={1088}
         className="absolute inset-0 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-linear-to-l from-ink via-ink/90 to-ink/60" />
+      <div className="absolute inset-0 bg-linear-to-l from-ink via-ink/50 to-ink/60" />
       <div className="container-luxe relative">
         <div className="max-w-2xl">
           <span className="eyebrow">تواصل معنا على مدار 24/7</span>
@@ -51,7 +51,7 @@ export default function ClosingCTA() {
             احجز موعدك اليوم وتحدّث مباشرة مع فريقنا القانوني المتخصص.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
-            <Link href="/book-consultation" className="btn-gold btn-gold-hover">
+            <Link href="/book-consultation" className="btn-gold">
               احجز استشارة <ArrowUpLeft size={16} />
             </Link>
             <PhoneRipple />

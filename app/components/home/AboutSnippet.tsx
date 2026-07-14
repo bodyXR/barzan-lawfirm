@@ -4,20 +4,6 @@ import FadeUp from "../FadeUp";
 export default function AboutSnippet() {
   return (
     <section id="about" className="bg-noise overflow-hidden">
-      {/* ── Mobile: cinematic image banner ── */}
-      <div className="relative h-64 sm:h-80 lg:hidden">
-        <img
-          src="/about-office.jpg"
-          alt="مكتب حديث يطلّ على أفق الدوحة"
-          loading="lazy"
-          width={1600}
-          height={1200}
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-        <div className="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-[oklch(0.14_0.025_260)]" />
-        <div className="absolute inset-0 bg-linear-to-bl from-[oklch(0.78_0.13_82/0.12)] to-transparent" />
-      </div>
-
       {/* ── Content ── */}
       <div className="container-luxe grid gap-16 lg:grid-cols-2 lg:gap-24 items-center py-16 md:py-28 lg:py-40">
         <FadeUp>
